@@ -1,0 +1,73 @@
+name: doctor_app
+description: Medical application for doctors - Office Project
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # flutter_riverpod: ^2.4.9
+  # riverpod: ^2.4.9
+  # riverpod_annotation: ^2.3.5
+  # riverpod_generator: ^2.3.9
+  go_router: ^13.0.1  # For routing (or auto_route)
+  # http: ^1.1.2
+  # dio: ^5.3.3
+  # shared_preferences: ^2.2.2
+  intl: 0.20.2
+  # cached_network_image: ^3.3.0
+  # image_picker: ^1.0.4
+  # file_picker: ^6.1.1
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^3.1.0
+  url_launcher: ^6.3.2
+  dio:
+  shared_preferences:
+  jwt_decoder:
+  google_sign_in: ^6.2.1
+  image_picker:
+  file_picker: ^10.3.10
+  # equatable: ^2.0.5
+  # get_it: ^7.6.4
+  # injectable: ^2.1.2
+  
+  
+  # State persistence
+  # flutter_secure_storage: ^9.0.0
+  
+  # Date/Time
+  # flutter_datetime_picker: ^1.5.1
+  
+  # Charts
+  # fl_chart: ^0.65.0
+  
+  # PDF Generation
+  # printing: ^5.11.2
+  # pdf: ^3.10.4
+  
+  # QR Code
+  # qr_flutter: ^4.1.0
+  
+  # Local Notification
+  # flutter_local_notifications: ^16.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  # build_runner: ^2.4.7
+  # injectable_generator: ^2.1.5
+  # auto_route_generator: ^7.2.0  # If using auto_route
+  
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/common/placeholders/
+    - assets/images/common/logos/
+    # - assets/icons/
+    # - assets/fonts/
